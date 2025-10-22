@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Test Website</title>
-
   <style>
 
     body {
@@ -44,10 +43,42 @@
       transform: translateY(-2px);
       box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
     }
+
+ ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #333;
+      position: fixed;
+      top: 0;
+      width: 100%;
+    }
+
+    ul li {
+      float: right;
+    }
+
+    ul li a {
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+
+    ul li a:hover {
+      background-color: #111;
+    }
   </style>
 </head>
 
 <body>
+
+    <ul>
+    <li><a href="login.html">Home</a></li>
+  </ul>
+
   <h1>I HOPE THAT YOU'LL HAVE A GOOD DAY  :)</h1>
   <a href="page2.html" class="button">next ---></a>
 </body>
